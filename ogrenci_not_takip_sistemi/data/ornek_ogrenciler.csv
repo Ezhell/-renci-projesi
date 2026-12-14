@@ -1,0 +1,9 @@
+﻿Öğrenci No;Ad Soyad;Bölüm;Ders;Öğrenim Türü;Devam Durumu;Vize;Final;Ortalama;Harf Notu;Durum
+241501001;Ayşe Yılmaz;Bilgisayar Mühendisliği;Görsel Programlama;Örgün Öğretim;Var;85.00;92.00;89.20;BA;Geçti
+241501002;Mehmet Demir;Bilgisayar Mühendisliği;Veri Yapıları;Örgün Öğretim;Var;64.00;72.00;68.80;CC;Geçti
+241501003;Zeynep Kaya;Yazılım Mühendisliği;Görsel Programlama;İkinci Öğretim;Var;90.00;88.00;88.80;BA;Geçti
+241501004;Can Öztürk;Yazılım Mühendisliği;Yazılım Mimarisi;Örgün Öğretim;Var;42.00;48.00;45.60;FF;Kaldı
+241501005;Elif Arslan;Elektrik-Elektronik Müh.;Mikroişlemciler;Örgün Öğretim;Yok;78.00;81.00;79.80;DZ;Kaldı (Devamsız)
+241501006;Burak Şahin;Yönetim Bilişim Sistemleri;Veri Madenciliği;İkinci Öğretim;Var;55.00;62.00;59.20;DC;Geçti
+241501007;Selin Aydın;Bilgisayar Mühendisliği;Yapay Zeka;Örgün Öğretim;Var;94.00;96.00;95.20;AA;Geçti
+241501008;Emre Çelik;Yönetim Bilişim Sistemleri;Görsel Programlama;Örgün Öğretim;Var;35.00;50.00;44.00;FF;Kaldı

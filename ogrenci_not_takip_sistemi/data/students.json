@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "count": 8,
+  "students": [
+    {
+      "student_no": "241501001",
+      "full_name": "Ayşe Yılmaz",
+      "department": "Bilgisayar Mühendisliği",
+      "course": "Görsel Programlama",
+      "education_type": "Örgün Öğretim",
+      "attendance_ok": true,
+      "midterm": 85.0,
+      "final": 92.0
+    },
+    {
+      "student_no": "241501002",
+      "full_name": "Mehmet Demir",
+      "department": "Bilgisayar Mühendisliği",
+      "course": "Veri Yapıları",
+      "education_type": "Örgün Öğretim",
+      "attendance_ok": true,
+      "midterm": 64.0,
+      "final": 72.0
+    },
+    {
+      "student_no": "241501003",
+      "full_name": "Zeynep Kaya",
+      "department": "Yazılım Mühendisliği",
+      "course": "Görsel Programlama",
+      "education_type": "İkinci Öğretim",
+      "attendance_ok": true,
+      "midterm": 90.0,
+      "final": 88.0
+    },
+    {
+      "student_no": "241501004",
+      "full_name": "Can Öztürk",
+      "department": "Yazılım Mühendisliği",
+      "course": "Yazılım Mimarisi",
+      "education_type": "Örgün Öğretim",
+      "attendance_ok": true,
+      "midterm": 42.0,
+      "final": 48.0
+    },
+    {
+      "student_no": "241501005",
+      "full_name": "Elif Arslan",
+      "department": "Elektrik-Elektronik Müh.",
+      "course": "Mikroişlemciler",
+      "education_type": "Örgün Öğretim",
+      "attendance_ok": false,
+      "midterm": 78.0,
+      "final": 81.0
+    },
+    {
+      "student_no": "241501006",
+      "full_name": "Burak Şahin",
+      "department": "Yönetim Bilişim Sistemleri",
+      "course": "Veri Madenciliği",
+      "education_type": "İkinci Öğretim",
+      "attendance_ok": true,
+      "midterm": 55.0,
+      "final": 62.0
+    },
+    {
+      "student_no": "241501007",
+      "full_name": "Selin Aydın",
+      "department": "Bilgisayar Mühendisliği",
+      "course": "Yapay Zeka",
+      "education_type": "Örgün Öğretim",
+      "attendance_ok": true,
+      "midterm": 94.0,
+      "final": 96.0
+    },
+    {
+      "student_no": "241501008",
+      "full_name": "Emre Çelik",
+      "department": "Yönetim Bilişim Sistemleri",
+      "course": "Görsel Programlama",
+      "education_type": "Örgün Öğretim",
+      "attendance_ok": true,
+      "midterm": 35.0,
+      "final": 50.0
+    }
+  ]
+}
